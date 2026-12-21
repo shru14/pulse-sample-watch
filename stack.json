@@ -1,7 +1,7 @@
 {
  "tool": "pulse-stack-scan",
  "version": "1",
- "made": "2026-12-15",
+ "made": "2026-12-21",
  "deps": [
   {
    "eco": "docker",
@@ -164,7 +164,7 @@
  "agent_access": [],
  "signals": [],
  "changes": {
-  "since": "2026-12-07",
+  "since": "2026-12-15",
   "items": [],
   "other": {
    "added": [],
